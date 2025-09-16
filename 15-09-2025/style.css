@@ -1,0 +1,119 @@
+* {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+/* --------------------
+   Estilos base (Mobile até 600px) - ROXO
+-------------------- */
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    height: 550px;
+    background-color: #5b36e2;
+    border: 1px solid #808080;
+    margin: 10px;
+}
+
+.container2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    height: 550px;
+    background-color: #5b36e2;
+    border: 1px solid #808080;
+    margin: 10px;
+}
+
+.item,
+.item2 {
+    width: 90px;
+    height: 60px;
+    background-color: #2F1E61;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.item {
+    margin: 10px;
+}
+
+/* --------------------
+   Tablet (601px - 750px) - AZUL CLARO
+-------------------- */
+@media screen and (min-width: 601px) and (max-width: 750px) {
+    .container {
+        background-color: #19ceb0;
+    }
+
+    .container2 {
+        background-color: #19ceb0;
+    }
+
+    .item,
+    .item2 {
+        width: 90px;
+        height: 60px;
+        background-color: #1F594D;
+    }
+
+    .item {
+        margin: 10px;
+    }
+}
+
+/* --------------------
+   Tablet grande / Desktop pequeno (751px - 1200px) - VERDE
+-------------------- */
+@media screen and (min-width: 751px) and (max-width: 1200px) {
+    .container {
+        flex-direction: row;
+        height: 150px;
+        background-color: #127022;
+    }
+
+    .container2 {
+        background-color: #127022;
+    }
+
+    .item,
+    .item2 {
+        width: 120px;
+        height: 60px;
+        background-color: #143415;
+    }
+}
+
+/* --------------------
+   Desktop grande (acima de 1200px) - CINZA
+-------------------- */
+@media screen and (min-width: 1201px) {
+    .container {
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        height: 150px;
+        background-color: #F2F2F2;
+    }
+
+    .container2 {
+        background-color: #F2F2F2;
+    }
+
+    .item,
+    .item2 {
+        width: 180px;
+        height: 90px;
+        background-color: #404040;
+    }
+
+    .item {
+        margin: 0; /* volta ao padrão */
+    }
+}
